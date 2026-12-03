@@ -1,18 +1,18 @@
 function calcAverageCalories(days) {
+  if (days.length === 0) {
+    return 0;
+  }
+
   let total = 0;
 
   for (const item of days) {
     // console.log(item.calories);
 
     total += item.calories;
-  }
-  //   console.log(total / days.length);
 
-  if (days.length === 0) {
-    return 0;
-  } else {
-    return total / days.length;
+    //   console.log(total / days.length);
   }
+  return total / days.length;
 }
 
 // - xxx.length — количество элементов массива;
@@ -49,3 +49,20 @@ console.log(calcAverageCalories([])); // 0
 // +=	Прибавление к сумме
 // .length	Количество элементов массива
 // return	Возвращение результата
+
+// function calcAverageCalories(days) {
+//   let total = 0;
+
+//   for (const item of days) {
+//     // console.log(item.calories);
+
+//     total += item.calories;
+//   }
+//   //   console.log(total / days.length);
+
+//   if (days.length === 0) {
+//     return 0;
+//   } else {
+//     return total / days.length;
+//   }
+// }
